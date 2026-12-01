@@ -1,0 +1,133 @@
+{
+    "daily1": {
+      "itemGrants": [
+        "AthenaCharacter:CID_357_Athena_Commando_M_OrangeCamo",
+        "AthenaBackpack:BID_223_OrangeCamo"
+      ],
+      "DisplayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_CID_357_Athena_Commando_M_OrangeCamo.DA_Featured_CID_357_Athena_Commando_M_OrangeCamo",
+      "price": 1200
+    },
+    "daily2": {
+      "itemGrants": [
+        "AthenaDance:EID_DrumMajor"
+      ],
+      "price": 500
+    },
+    "daily3": {
+      "itemGrants": [
+        "AthenaCharacter:CID_356_Athena_Commando_F_Farmer"
+      ],
+      "DisplayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_CID_356_Athena_Commando_F_Farmer.DA_Featured_CID_356_Athena_Commando_F_Farmer",
+      "price": 800
+    },
+    "daily4": {
+      "itemGrants": [
+        "AthenaPickaxe:Pickaxe_ID_169_Farmer"
+      ],
+      "price": 800
+    },
+    "daily5": {
+      "itemGrants": [
+       "AthenaDance:EID_Breakboy"
+      ],
+      "price": 500
+    },
+    "daily6": {
+      "itemGrants": [
+        "AthenaBackpack:BID_220_FarmerFemale"
+      ],
+      "price": 200
+    },
+    "featured1": {
+      "itemGrants": [
+        "AthenaCharacter:CID_017_Athena_Commando_M"
+      ],
+      "DisplayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_SMaleHID017.DA_Featured_SMaleHID017",
+      "price": 1200,
+      "set": "1"
+    },
+    "featured2": {
+      "itemGrants": [
+        "AthenaCharacter:CID_028_Athena_Commando_F"
+      ],
+      "DisplayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_SFemaleHID028.DA_Featured_SFemaleHID028",
+      "price": 1200,
+      "set": "1"
+    },
+    "featured3": {
+      "itemGrants": [
+        "AthenaPickaxe:Pickaxe_Lockjaw"
+      ],
+      "DisplayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_PickaxeLockjaw.DA_Featured_PickaxeLockjaw",
+      "price": 1500,
+      "set": "1"
+    },
+    "featured4": {
+      "itemGrants": [
+        "AthenaGlider:Glider_ID_001"
+      ],
+      "DisplayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_GliderMiG.DA_Featured_GliderMiG",
+      "price": 500,
+      "set": "1"
+    },
+    "featured5": {
+      "itemGrants": [
+        "AthenaCharacter:CID_265_Athena_Commando_F_AnimalJackets",
+        "AthenaBackpack:BID_146_AnimalJacketsFemale"
+      ],
+      "DisplayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_CID_265_Athena_Commando_F_AnimalJackets.DA_Featured_CID_265_Athena_Commando_F_AnimalJackets",
+      "price": 1500,
+      "set": "2"
+    },
+    "featured6": {
+      "itemGrants": [
+        "AthenaCharacter:CID_264_Athena_Commando_M_AnimalJackets",
+        "AthenaBackpack:BID_145_AnimalJacketsMale"
+      ],
+      "DisplayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_CID_264_Athena_Commando_M_AnimalJackets.DA_Featured_CID_264_Athena_Commando_M_AnimalJackets",
+      "price": 1500,
+      "set": "2"
+    },
+    "featured7": {
+      "itemGrants": [
+        "AthenaGlider:Glider_ID_093_AnimalJackets"
+      ],
+      "DisplayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_Glider_ID_093_AnimalJackets.DA_Featured_Glider_ID_093_AnimalJackets",
+      "price": 800,
+      "set": "2"
+    },
+    "featured8": {
+      "itemGrants": [
+        "AthenaPickaxe:Pickaxe_ID_119_AnimalJackets"
+      ],
+      "DisplayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_Pickaxe_ID_119_AnimalJackets.DA_Featured_Pickaxe_ID_119_AnimalJackets",
+      "price": 500,
+      "set": "2"
+    },
+    "featured9": {
+      "itemGrants": [
+        "AthenaCharacter:CID_373_Athena_Commando_M_Pirate01",
+        "AthenaBackpack:BID_238_Pirate02Male"
+      ],
+      "DisplayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_CID_373_Athena_Commando_M_Pirate01.DA_Featured_CID_373_Athena_Commando_M_Pirate01",
+      "price": 1200,
+      "set": "3"
+    },
+    "featured10": {
+      "itemGrants": [
+        "AthenaCharacter:CID_372_Athena_Commando_F_Pirate01",
+        "AthenaBackpack:BID_236_Pirate01Female"
+      ],
+      "DisplayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_CID_372_Athena_Commando_F_Pirate01.DA_Featured_CID_372_Athena_Commando_F_Pirate01",
+      "price": 1200,
+      "set": "3"
+    },
+    "featured11": {
+      "itemGrants": [
+        "AthenaPickaxe:Pickaxe_ID_182_PirateWheel"
+      ],
+      "DisplayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_Pickaxe_ID_182_PirateWheel.DA_Featured_Pickaxe_ID_182_PirateWheel",
+      "price": 800,
+      "set": "3"
+    }
+  }
